@@ -4,7 +4,7 @@
 
 **A custom crosshair overlay for Windows 10 and 11 — external, click-through, and drawn on top of the game.**
 
-[Download the latest release](https://github.com/Dopemodz420/DopesCrosshairTool/releases/latest) · Free to use, all rights reserved
+[Download the latest release](https://github.com/Dopemodz420/Smoke-ForgeLabs-Crosshair/releases/latest) · Free to use, all rights reserved
 
 </div>
 
@@ -54,7 +54,7 @@ Your own PNG, JPG, GIF or SVG files can be dropped in too, with transparency and
 
 ## Download
 
-Grab the installer from the [releases page](https://github.com/Dopemodz420/DopesCrosshairTool/releases/latest) and
+Grab the installer from the [releases page](https://github.com/Dopemodz420/Smoke-ForgeLabs-Crosshair/releases/latest) and
 run it. It installs per user — no administrator prompt unless you want one — and adds a desktop and Start Menu
 shortcut.
 
