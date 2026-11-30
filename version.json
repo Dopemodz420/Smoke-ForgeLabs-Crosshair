@@ -1,7 +1,7 @@
 {
-  "version": "1.3.2",
-  "url": "https://github.com/Dopemodz420/Smoke-ForgeLabs-Crosshair/releases/tag/v1.3.2",
-  "installer": "https://github.com/Dopemodz420/Smoke-ForgeLabs-Crosshair/releases/download/v1.3.2/SmokeForgeLabsCrosshair-Setup-1.3.2.exe",
-  "notes": "v1.3.2 - Test build for the launch update banner. The only change is the version label, so a 1.3.1 install should show the update banner on launch.",
+  "version": "1.3.3",
+  "url": "https://github.com/Dopemodz420/Smoke-ForgeLabs-Crosshair/releases/tag/v1.3.3",
+  "installer": "https://github.com/Dopemodz420/Smoke-ForgeLabs-Crosshair/releases/download/v1.3.3/SmokeForgeLabsCrosshair-Setup-1.3.3.exe",
+  "notes": "v1.3.3 - Fixes the download and install behind the update banner. GitHub answers a release download with a redirect, and the old downloader saved the empty redirect instead of the installer, so the app closed and nothing was installed. Downloads now follow the redirect, the file size is checked before anything runs, and the app reopens if an install fails.",
   "mandatory": false
 }
